@@ -614,7 +614,7 @@ class CoreMusicCog(commands.Cog):
             embed = discord.Embed(
                 title="Astro 3.0L Update",
                 description=(
-                    "Astro 3.0L is coming soon - the biggest update ever made to Astro. "
+                    "Astro 3.0L is on December 14th - the biggest update ever made to Astro. "
                     "The bot has been completely rebuilt from the ground up with cleaner, more streamlined embeds, "
                     "stronger reliability, and the foundation for future features."
                 ),
@@ -623,7 +623,7 @@ class CoreMusicCog(commands.Cog):
             embed.add_field(
                 name="What's Changing",
                 value=(
-                    "- **A new, streamlined design**: Upgraded to Discord's modern Components V2 layout for cleaner, unified, easier-to-read music cards.\n"
+                    "- **A new, streamlined design**: Upgraded to Discord's modern Components V2 layout for cleaner, more powerful, unified, easier-to-read music cards.\n"
                     "- **Persistent pagination**: Auto Link Lookup now uses pagination, and ALL multi-link pagianted results stay interactive forever, and no longer expire after a short timeout.\n"
                     "- **Rebuilt internals**: The whole thing has been redone in JavaScript to take full advantage of all of Discord's features."
                 ),
@@ -644,14 +644,6 @@ class CoreMusicCog(commands.Cog):
                     "No further action is needed."
                 ),
                 inline=True
-            )
-            embed.add_field(
-                name="Want to try the Astro 3.0L BETA?",
-                value=(
-                    "Interested in participating in the Astro 3.0L BETA or trying it out before it releases? "
-                    f"Join our **[official Discord server]({SUPPORT_SERVER_URL})**!"
-                ),
-                inline=False
             )
             embed.add_field(
                 name="Questions, feedback or privacy?",

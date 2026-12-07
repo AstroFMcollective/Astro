@@ -9,7 +9,7 @@ from io import BytesIO
 
 ASTRO_30L_PERMISSIONS_GUIDE_URL = "https://docs.google.com/document/d/19TD09wfqNDXVHFpd_tYx3UWYr-s-iH-rdF-CakxIOVI/edit?usp=sharing"
 ASTRO_30L_DISCLAIMER = (
-    "-# Astro 3.0L is coming soon. MODS & ADMINS: please review Astro's server permissions and assign new ones. Learn more by running the /3-0l command. "
+    "-# Astro 3.0L is coming on December 14th. MODS & ADMINS: please review Astro's server permissions and assign new ones. Learn more by running the /3-0l command. "
     f"[3.0L Permissions Guide...]({ASTRO_30L_PERMISSIONS_GUIDE_URL})"
 )
 
